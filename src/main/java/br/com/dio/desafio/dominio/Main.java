@@ -1,5 +1,6 @@
 package br.com.dio.desafio.dominio;
 
+import java.awt.*;
 import java.time.LocalDate;
 
 public class Main {
@@ -15,14 +16,39 @@ public class Main {
     curso2.setTitulo("Curso js");
     curso2.setDescricao("Descrição do curso js");
     curso2.setCargaHoraria(10);
+    Conteudo conteudo = new Curso();
+
 
     mentoria.setTitulo("Curso de Java");
     mentoria.setDescricao("descriçao mentoria java");
     mentoria.setData(LocalDate.now());
 
 
-    System.out.println(curso);
-    System.out.println(curso2);
-   System.out.println(mentoria);
+
+//
+//    System.out.println(curso);
+//    System.out.println(curso2);
+//   System.out.println(mentoria);
+
+    BootCamp bootCamp = new BootCamp();
+    bootCamp.setNome("Nome do bootCamp Java");
+    bootCamp.setDescricao("Descrição Bootcamp Java Developer ");
+    bootCamp.getConteudos().add(curso);
+    bootCamp.getConteudos().add(curso2);
+    bootCamp.getConteudos().add(mentoria);
+
+    Dev claudio = new Dev();
+    claudio.setNome("Cláudio");
+    claudio.inscreverBootCamp(bootCamp);
+
+
+    System.out.println("Conteudos inscritos" + claudio.getConteudosInscritos());
+
+    Dev joao = new Dev();
+    joao.setNome("Joao");
+    joao.inscreverBootCamp(bootCamp);
+
+        System.out.println("Conteudos inscritos" + joao.getConteudosInscritos());
+
     }
 }
