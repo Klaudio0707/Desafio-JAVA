@@ -1,6 +1,8 @@
 package br.com.dio.desafio.dominio;
 
 import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.util.Date;
 
 public class Mentoria extends Conteudo {
 
@@ -23,12 +25,14 @@ public class Mentoria extends Conteudo {
         this.data = data;
     }
 
+
     @Override
     public String toString() {
+        DateTimeFormatter formatadoData = DateTimeFormatter.ofPattern("dd/MM/yy");
         return "Mentoria{" +
                 "titulo='" + getTitulo() + '\'' +
                 ", descricao='" + getDescricao() + '\'' +
-                ", data=" + data +
+                ", data=" + data.format(formatadoData) +
                 '}';
     }
 }

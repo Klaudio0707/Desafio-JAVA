@@ -40,7 +40,12 @@ public class Main {
     Dev claudio = new Dev();
     claudio.setNome("Cláudio");
     claudio.inscreverBootCamp(bootCamp);
+    claudio.progredir();
+    claudio.progredir();
+    claudio.calcularTotalXp();
 
+        System.out.println("Conteúdos Concluídos Cláudio: " + claudio.getConteudosConcluidos());
+        System.out.println("XP Total Cláudio: " + claudio.calcularTotalXp());
 
     System.out.println("Conteudos inscritos" + claudio.getConteudosInscritos());
 

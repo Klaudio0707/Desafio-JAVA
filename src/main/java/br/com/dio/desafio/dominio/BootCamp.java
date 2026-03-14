@@ -58,6 +58,9 @@ public class BootCamp {
     public void setConteudos(Set<Conteudo> conteudos) {
         this.conteudos = conteudos;
     }
+    public void adicionarConteudo(Conteudo conteudo) {
+        this.conteudos.add(conteudo);
+    }
 
     @Override
     public boolean equals(Object o) {
